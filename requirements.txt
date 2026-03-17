@@ -1,0 +1,14 @@
+# Backend runtime dependencies inferred from backend/*.py imports
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pandas
+requests
+openai
+databricks-sql-connector
+langchain-google-genai
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
